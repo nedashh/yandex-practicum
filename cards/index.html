@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КАРП/зачетка</title>
+    <link rel="icon" href="res/favicon.ico" type="image/x-icon">
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+    <main>
+        <h1>КАРП</h1>
+        <h3 id="f">добавляйте карточки своих любимых персонажей из игр, аниме, манги, фильмов и т.д.</h3>
+        <div id="inputContainer">
+            <form name="addHero" class="form">
+                <input type="text" id="heroName" placeholder="Имя персонажа">
+                <input type="text" id="heroDescription" placeholder="Описание">
+                <input type="file" id="heroImage" accept="image/png, image/jpeg, image/jpg, image/gif">
+                <div class="form-parameters">
+                    <input class="form-input parameter-input" type="number" name="str" id="str" min="1" max="99" placeholder="Сила" />
+                    <input class="form-input parameter-input" type="number" name="agi" id="agi" min="1" max="99" placeholder="Ловкость" />
+                    <input class="form-input parameter-input" type="number" name="hp" id="hp" min="1" max="100" placeholder="Очки жизни" />
+                    <input class="form-input parameter-input" type="number" name="int" id="int" min="1" max="99" placeholder="Интеллект" />
+                </div>
+                <button id="addButton">Добавить персонажа</button>
+                <p id="errorText"></p>
+            </form>
+        </div>
+        <div id="heroesContainer"></div>
+        <script src="script.js"></script>
+    </main>
+    
+</body>
+</html>
